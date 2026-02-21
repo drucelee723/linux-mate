@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.a
+*.so
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files (too large for git)
+*.rknn
+*.onnx
+*.pt
+
+# Database files
+*.db
+face_database.bin
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
